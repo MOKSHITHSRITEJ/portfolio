@@ -1,24 +1,23 @@
 :root {
     --primary-gold: #DDBB6A;
     --secondary-gray: #D3D3D5;
-    --card-bg: #111; /* Darker background for cards */
+    --card-bg: #111; 
 }
 
 body {
     background-color: black;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     margin: 0;
-    padding: 30px 50px; /* Increased side padding */
+    padding: 30px 50px; 
     color: var(--secondary-gray);
 }
 
-/* --- HEADER SECTION --- */
 header {
     display: flex;
     justify-content: space-between;
     align-items: center;
     padding: 20px 0;
-    margin-bottom: 60px; /* Space between header and new content */
+    margin-bottom: 60px;
 }
 
 .header-left-group {
@@ -45,7 +44,6 @@ header {
     display: inline-block;
 }
 
-/* --- BUTTONS & ICONS --- */
 .about-btn {
     display: inline-block;
     margin-top: 15px;
@@ -86,7 +84,6 @@ header {
     filter: drop-shadow(0 0 8px var(--primary-gold));
 }
 
-/* --- PROFILE PICTURE --- */
 .profile-pic {
     height: 150px; 
     width: 150px;
@@ -104,7 +101,6 @@ header {
     box-shadow: 0 0 30px 10px rgba(221, 187, 106, 0.8);
 }
 
-/* --- NEW SECTION: WHAT I DO (Cards) --- */
 .section-title {
     color: var(--primary-gold);
     font-size: 22px;
@@ -116,12 +112,12 @@ header {
 .services-container {
     display: flex;
     gap: 30px;
-    flex-wrap: wrap; /* Allows cards to stack on small screens */
+    flex-wrap: wrap; 
     margin-bottom: 60px;
 }
 
 .service-card {
-    flex: 1; /* Makes cards equal width */
+    flex: 1; 
     background-color: var(--card-bg);
     padding: 25px;
     border-radius: 10px;
@@ -148,7 +144,7 @@ header {
     color: #aaa;
 }
 
-/* --- NEW SECTION: TECH STACK BAR --- */
+
 .tech-stack {
     border-top: 1px solid #333;
     padding-top: 30px;
