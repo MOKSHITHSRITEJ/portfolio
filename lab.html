@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mission Engineering Lab — Mokshith Sri Tej Posimsetty</title>
+    <meta name="description" content="Interactive space, robotics, drone PID, electronics pinout, and CNN machine learning lab built by Mokshith Sri Tej Posimsetty.">
+    <meta name="theme-color" content="#09090B">
+
+    <link rel="canonical" href="https://mokshithsritej.github.io/portfolio/lab.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Mission Engineering Lab — Mokshith Sri Tej Posimsetty">
+    <meta property="og:description" content="Live ISS orbital tracker, interactive drone PID stabilizer, ESP32/Arduino pinout map, and 3x3 CNN visualizer.">
+    <meta property="og:url" content="https://mokshithsritej.github.io/portfolio/lab.html">
+    <meta property="og:image" content="https://mokshithsritej.github.io/portfolio/assets/og-lab.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://mokshithsritej.github.io/portfolio/assets/og-lab.png">
+
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2309090B'/%3E%3Cpath d='M22 21L11 32l11 11M42 21l11 11-11 11M36 17L28 47' fill='none' stroke='%23DDBB6A' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+    <header class="site-header" id="site-header">
+        <div class="container nav-inner">
+            <a href="index.html" class="brand" aria-label="Mokshith Sri Tej Posimsetty — Home">
+                <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="8 6 2 12 8 18"></polyline><polyline points="16 6 22 12 16 18"></polyline><line x1="14" y1="4" x2="10" y2="20"></line></svg></span>
+                <span>Mokshith<span class="brand-dot">.</span></span>
+            </a>
+            <nav class="nav-links" aria-label="Primary navigation">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="projects.html" class="nav-link">Projects</a>
+                <a href="lab.html" class="nav-link" aria-current="page">Lab</a>
+                <a href="analytics.html" class="nav-link">Analytics</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to light theme" title="Toggle theme">
+                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
+                    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                </button>
+                <a href="Mokshith_Sri_Tej_Posimsetty_Resume.pdf" class="btn btn-sm btn-outline nav-resume" download="Mokshith_Sri_Tej_Posimsetty_Resume.pdf"><span>Resume</span></a>
+                <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+                    <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"></line><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="17" x2="20" y2="17"></line></svg>
+                    <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"></line><line x1="18" y1="6" x2="6" y2="18"></line></svg>
+                </button>
+            </div>
+        </div>
+        <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+            <nav class="container mobile-nav" aria-label="Mobile navigation">
+                <a href="index.html" class="mobile-link">Home</a>
+                <a href="about.html" class="mobile-link">About</a>
+                <a href="projects.html" class="mobile-link">Projects</a>
+                <a href="lab.html" class="mobile-link" aria-current="page">Lab</a>
+                <a href="analytics.html" class="mobile-link">Analytics</a>
+                <a href="contact.html" class="mobile-link">Contact</a>
+                <a href="Mokshith_Sri_Tej_Posimsetty_Resume.pdf" class="btn btn-primary mobile-resume" download="Mokshith_Sri_Tej_Posimsetty_Resume.pdf"><span>Download Resume (PDF)</span></a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="page-hero">
+            <div class="ambient-backdrop" aria-hidden="true"></div>
+            <div class="container">
+                <span class="section-eyebrow">LAB-01 // INTERACTIVE FLIGHT DECK</span>
+                <h1 class="page-title">Space, Robotics, Electronics &amp; AI Lab.</h1>
+                <p class="page-lead">Hands-on simulations and live telemetry exploring the domains I care most about: orbital tracking, drone PID control, microcontroller wiring, and convolutional vision math.</p>
+            </div>
+        </section>
+
+        <!-- 1. Live ISS Orbital Telemetry -->
+        <section class="section" id="iss-lab">
+            <div class="container">
+                <div class="section-head-row reveal">
+                    <div class="section-head">
+                        <span class="section-eyebrow">ORB-01 // SPACE TELEMETRY</span>
+                        <h2 class="section-title">Live ISS Orbital Tracker</h2>
+                        <p class="section-subtitle">Real-time latitude, longitude, altitude, and velocity for the International Space Station (NORAD 25544).</p>
+                    </div>
+                    <button type="button" class="btn btn-outline btn-sm" id="iss-refresh-btn"><span>Sync Orbit</span></button>
+                </div>
+
+                <div class="status-banner" id="iss-status" data-tone="info" style="margin-bottom:20px;">
+                    <span class="status-banner-left">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+                        <span id="iss-status-text">Contacting live orbital telemetry...</span>
+                    </span>
+                    <span class="mono" style="font-size:0.74rem;">Inclination: 51.6&deg;</span>
+                </div>
+
+                <div class="card reveal">
+                    <div class="iss-top-grid">
+                        <div class="iss-map-wrap">
+                            <svg class="iss-map-svg" viewBox="0 0 720 360" role="img" aria-label="Equirectangular orbital ground track map of the International Space Station">
+                                <!-- Graticule Grid -->
+                                <g stroke="var(--border)" stroke-width="1">
+                                    <line x1="0" y1="60" x2="720" y2="60"/><line x1="0" y1="120" x2="720" y2="120"/>
+                                    <line x1="0" y1="180" x2="720" y2="180" stroke="var(--border-strong)" stroke-dasharray="5 5"/>
+                                    <line x1="0" y1="240" x2="720" y2="240"/><line x1="0" y1="300" x2="720" y2="300"/>
+                                    <line x1="120" y1="0" x2="120" y2="360"/><line x1="240" y1="0" x2="240" y2="360"/>
+                                    <line x1="360" y1="0" x2="360" y2="360" stroke="var(--border-strong)" stroke-dasharray="5 5"/>
+                                    <line x1="480" y1="0" x2="480" y2="360"/><line x1="600" y1="0" x2="600" y2="360"/>
+                                </g>
+                                <!-- Reference Hyderabad Marker (17.39 N, 78.49 E) -->
+                                <circle cx="517" cy="145" r="3.5" fill="var(--text-secondary)"/>
+                                <text x="524" y="148" fill="var(--text-muted)" font-family="JetBrains Mono" font-size="9">HYD</text>
+                                <text x="10" y="174" fill="var(--text-muted)" font-family="JetBrains Mono" font-size="9">EQ 0&deg;</text>
+                                <text x="366" y="16" fill="var(--text-muted)" font-family="JetBrains Mono" font-size="9">0&deg; MER</text>
+                                <polyline id="iss-trail" fill="none" stroke="var(--accent)" stroke-opacity="0.7" stroke-width="2" stroke-linejoin="round"/>
+                                <circle id="iss-pulse" cx="360" cy="180" r="14" fill="var(--accent-soft)" stroke="var(--accent)" stroke-opacity="0.55" stroke-width="1"/>
+                                <circle id="iss-marker" cx="360" cy="180" r="5" fill="var(--accent)"/>
+                            </svg>
+                        </div>
+                        <div class="compass-card">
+                            <span class="mono-label">Bearing from Hyderabad</span>
+                            <svg class="compass-svg" viewBox="0 0 180 180" role="img" aria-label="Bearing compass from Hyderabad to ISS">
+                                <circle cx="90" cy="90" r="70" fill="var(--surface)" stroke="var(--border-strong)" stroke-width="1.5"/>
+                                <circle cx="90" cy="90" r="46" fill="none" stroke="var(--border)" stroke-dasharray="4 4"/>
+                                <text x="90" y="14" text-anchor="middle" fill="var(--text-muted)" font-family="JetBrains Mono" font-size="11" font-weight="600">N</text>
+                                <text x="171" y="94" text-anchor="middle" fill="var(--text-muted)" font-family="JetBrains Mono" font-size="11" font-weight="600">E</text>
+                                <text x="90" y="175" text-anchor="middle" fill="var(--text-muted)" font-family="JetBrains Mono" font-size="11" font-weight="600">S</text>
+                                <text x="9" y="94" text-anchor="middle" fill="var(--text-muted)" font-family="JetBrains Mono" font-size="11" font-weight="600">W</text>
+                                <g id="iss-compass-needle">
+                                    <polygon points="90,26 84,92 96,92" fill="var(--accent)"/>
+                                    <polygon points="90,148 85,92 95,92" fill="var(--text-muted)" fill-opacity="0.45"/>
+                                </g>
+                                <circle cx="90" cy="90" r="5" fill="var(--text)"/>
+                            </svg>
+                            <div style="text-align:center;">
+                                <div class="metric-value" id="iss-dist-hyd" style="font-size:1.3rem;">--</div>
+                                <div class="mono" id="iss-bearing-hyd" style="font-size:0.78rem; color:var(--text-muted);">--</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="metrics-strip" style="margin-top:20px;">
+                        <div class="metric-item"><span class="metric-value" id="iss-lat">--</span><span class="metric-label">Latitude</span></div>
+                        <div class="metric-item"><span class="metric-value" id="iss-lon">--</span><span class="metric-label">Longitude</span></div>
+                        <div class="metric-item"><span class="metric-value" id="iss-alt">--</span><span class="metric-label">Altitude</span></div>
+                        <div class="metric-item"><span class="metric-value" id="iss-vel">--</span><span class="metric-label">Orbital velocity</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Drone PID Stabilizer -->
+        <section class="section section-alt" id="drone-lab">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-eyebrow">CTL-02 // DRONES &amp; ROBOTICS</span>
+                    <h2 class="section-title">Drone PID Attitude Stabilizer</h2>
+                    <p class="section-subtitle">Trigger a wind gust and tune P, I, and D gains live to see how a real flight controller levels a quadcopter frame and adjusts differential motor thrust.</p>
+                </div>
+
+                <div class="grid-2 reveal">
+                    <div class="card" style="display:flex; flex-direction:column; gap:18px;">
+                        <div class="panel-header" style="margin:0;">
+                            <span class="mono-label">Artificial Horizon</span>
+                            <span class="mono-meta" id="pid-angle">+22.0&deg;</span>
+                        </div>
+                        <svg viewBox="0 0 280 160" class="schematic" role="img" aria-label="Wireframe quadcopter roll attitude indicator">
+                            <line id="horizon-line" x1="20" y1="80" x2="260" y2="80" stroke="var(--border-strong)" stroke-dasharray="4 4" stroke-width="1.5"/>
+                            <g id="drone-attitude-group">
+                                <line x1="60" y1="80" x2="220" y2="80" stroke="var(--accent)" stroke-width="4" stroke-linecap="round"/>
+                                <rect x="118" y="69" width="44" height="22" rx="6" fill="var(--surface-elevated)" stroke="var(--accent)" stroke-width="2"/>
+                                <rect x="46" y="68" width="28" height="10" rx="3" fill="var(--surface-elevated)" stroke="var(--text-secondary)"/>
+                                <rect x="206" y="68" width="28" height="10" rx="3" fill="var(--surface-elevated)" stroke="var(--text-secondary)"/>
+                                <line x1="36" y1="62" x2="84" y2="62" stroke="var(--text)" stroke-width="2.5" stroke-linecap="round"/>
+                                <line x1="196" y1="62" x2="244" y2="62" stroke="var(--text)" stroke-width="2.5" stroke-linecap="round"/>
+                            </g>
+                        </svg>
+                        <div class="wb-gh-kpis">
+                            <div class="wb-gh-box">
+                                <div class="hbar-top"><span>Left Motors</span><span class="chart-num" id="motor-left-val">52%</span></div>
+                                <div class="hbar-track" style="margin-top:6px;"><div class="hbar-fill" id="motor-left-bar" style="width:52%;"></div></div>
+                            </div>
+                            <div class="wb-gh-box">
+                                <div class="hbar-top"><span>Right Motors</span><span class="chart-num" id="motor-right-val">52%</span></div>
+                                <div class="hbar-track" style="margin-top:6px;"><div class="hbar-fill" id="motor-right-bar" style="width:52%;"></div></div>
+                            </div>
+                        </div>
+                        <div class="form-actions">
+                            <button type="button" class="btn btn-secondary btn-sm" id="gust-left">Gust Left</button>
+                            <button type="button" class="btn btn-secondary btn-sm" id="gust-right">Gust Right</button>
+                            <button type="button" class="btn btn-outline btn-sm" id="pid-reset">Reset Tilt</button>
+                        </div>
+                    </div>
+
+                    <div class="card" style="display:flex; flex-direction:column; gap:18px;">
+                        <div class="panel-header" style="margin:0;">
+                            <span class="mono-label">Error Oscilloscope</span>
+                            <span class="mono-meta">Target: 0.0&deg;</span>
+                        </div>
+                        <canvas id="pid-scope" class="pid-canvas" width="520" height="160" aria-label="Real-time PID tilt angle response graph"></canvas>
+                        <div class="slider-group">
+                            <label class="slider-row" for="gain-kp">
+                                <span class="mono">Kp <strong id="val-kp">2.6</strong></span>
+                                <input type="range" id="gain-kp" min="0.4" max="6" step="0.1" value="2.6">
+                            </label>
+                            <label class="slider-row" for="gain-ki">
+                                <span class="mono">Ki <strong id="val-ki">0.30</strong></span>
+                                <input type="range" id="gain-ki" min="0" max="2" step="0.05" value="0.30">
+                            </label>
+                            <label class="slider-row" for="gain-kd">
+                                <span class="mono">Kd <strong id="val-kd">2.4</strong></span>
+                                <input type="range" id="gain-kd" min="0" max="6" step="0.1" value="2.4">
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2D Drone Waypoint Autopilot -->
+                <div class="card reveal" style="margin-top:22px; display:flex; flex-direction:column; gap:14px;">
+                    <div class="chart-head">
+                        <div>
+                            <h3 style="margin:0 0 3px;">2D Drone Waypoint Autopilot</h3>
+                            <p style="margin:0; font-size:0.86rem; color:var(--text-muted);">Click anywhere on the grid to place waypoints and watch the quadcopter steer, bank, and stabilize using a live PD loop.</p>
+                        </div>
+                        <div class="form-actions">
+                            <span class="mono" id="wp-readout" style="font-size:0.78rem; color:var(--accent);">WP 1/3</span>
+                            <button type="button" class="btn btn-secondary btn-sm" id="wp-patrol">Auto Patrol</button>
+                            <button type="button" class="btn btn-outline btn-sm" id="wp-clear">Clear Path</button>
+                        </div>
+                    </div>
+                    <div class="drone-arena-wrap">
+                        <canvas id="drone-arena" class="drone-arena-canvas" width="720" height="280" aria-label="Interactive 2D drone waypoint flight arena"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. ESP32 & Arduino Pinout Explorer -->
+        <section class="section" id="pinout-lab">
+            <div class="container">
+                <div class="section-head-row reveal">
+                    <div class="section-head">
+                        <span class="section-eyebrow">HW-03 // ELECTRONICS</span>
+                        <h2 class="section-title">Microcontroller Pinout Explorer</h2>
+                        <p class="section-subtitle">Tap any highlighted pin to inspect how it is wired in my real ASL OLED and Smart Parking Gate builds.</p>
+                    </div>
+                    <div class="filter-tabs" role="group" aria-label="Select microcontroller board">
+                        <button type="button" class="filter-btn active" data-board="esp32" aria-pressed="true">ESP32 (ASL)</button>
+                        <button type="button" class="filter-btn" data-board="arduino" aria-pressed="false">Arduino Uno (Gate)</button>
+                    </div>
+                </div>
+
+                <div class="grid-2 reveal">
+                    <div class="card">
+                        <div class="panel-header"><span class="mono-label" id="pinout-board-title">ESP32 DevKit · ASL OLED Receiver</span></div>
+                        <div id="pinout-svg-wrap"></div>
+                        <div class="wb-presets" id="pin-btn-row" style="margin-top:14px;"></div>
+                    </div>
+                    <div class="card" style="display:flex; flex-direction:column; justify-content:center; gap:14px;">
+                        <span class="section-eyebrow" id="pin-detail-proto" style="margin:0;">I2C SDA</span>
+                        <h3 class="section-title" id="pin-detail-name" style="margin:0;">GPIO21</h3>
+                        <h4 id="pin-detail-role" style="margin:0; font-family:var(--font-display); color:var(--text);">Serial Data Line (SDA)</h4>
+                        <p id="pin-detail-wire" style="margin:0; color:var(--text-secondary);">Streams ASL character strings &amp; full-word buffers to the OLED.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. CNN Convolution Visualizer -->
+        <section class="section section-alt" id="cnn-lab">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-eyebrow">AI-04 // MACHINE LEARNING</span>
+                    <h2 class="section-title">3&times;3 CNN Convolution Visualizer</h2>
+                    <p class="section-subtitle">Click pixels, swap filter kernels, or step through the sliding window behind my Plant Disease Detection and ASL vision classifiers.</p>
+                </div>
+
+                <div class="cnn-card reveal">
+                    <div class="cnn-controls">
+                        <div class="filter-tabs" role="group" aria-label="Input pixel pattern presets">
+                            <button type="button" class="filter-btn active" data-cnn-preset="leaf" aria-pressed="true">Leaf Edge</button>
+                            <button type="button" class="filter-btn" data-cnn-preset="edge" aria-pressed="false">Vertical Bar</button>
+                            <button type="button" class="filter-btn" data-cnn-preset="cross" aria-pressed="false">Cross Shape</button>
+                        </div>
+                        <div class="search-controls">
+                            <label for="cnn-kernel-select" class="skip-link">Select convolution kernel</label>
+                            <select id="cnn-kernel-select" class="control-select" aria-label="Select convolution kernel">
+                                <option value="vsobel">Vertical Edge (Sobel)</option>
+                                <option value="hsobel">Horizontal Edge</option>
+                                <option value="sharpen">Sharpen</option>
+                                <option value="blur">Box Sum (Smoothing)</option>
+                            </select>
+                            <button type="button" class="btn btn-sm btn-secondary" id="cnn-step-btn">Step</button>
+                            <button type="button" class="btn btn-sm btn-primary" id="cnn-play-btn">Play Scan</button>
+                            <button type="button" class="btn btn-sm btn-outline" id="cnn-reset-btn">Reset</button>
+                        </div>
+                    </div>
+
+                    <div class="cnn-stage">
+                        <div class="cnn-block">
+                            <span class="cnn-block-label">6&times;6 Input Pixels (Tap to Edit)</span>
+                            <div class="cnn-grid cnn-grid-6" id="cnn-input-grid" role="group" aria-label="6 by 6 input pixel grid"></div>
+                        </div>
+                        <div class="cnn-op" aria-hidden="true">&lowast;</div>
+                        <div class="cnn-block">
+                            <span class="cnn-block-label">3&times;3 Filter Kernel</span>
+                            <div class="cnn-grid cnn-grid-3" id="cnn-kernel-grid" aria-label="3 by 3 filter kernel"></div>
+                        </div>
+                        <div class="cnn-op" aria-hidden="true">=</div>
+                        <div class="cnn-block">
+                            <span class="cnn-block-label">4&times;4 Feature Map (Tap Cell)</span>
+                            <div class="cnn-grid cnn-grid-4" id="cnn-output-grid" role="group" aria-label="4 by 4 feature map"></div>
+                        </div>
+                    </div>
+
+                    <div class="cnn-readout" aria-live="polite">
+                        <div class="panel-header" style="margin-bottom:6px; padding-bottom:8px;">
+                            <span class="mono-label" id="cnn-pos-label">Window (1, 1) &rarr; Output[0][0]</span>
+                            <span class="mono-meta" id="cnn-kernel-desc">Highlights sharp left-to-right intensity transitions.</span>
+                        </div>
+                        <div class="cnn-formula" id="cnn-formula"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Logic Gate & Binary Circuit Sandbox -->
+        <section class="section" id="logic-lab">
+            <div class="container">
+                <div class="section-head-row reveal">
+                    <div class="section-head">
+                        <span class="section-eyebrow">DIG-05 // DIGITAL LOGIC</span>
+                        <h2 class="section-title">Logic Gate &amp; Binary Circuit Sandbox</h2>
+                        <p class="section-subtitle">Toggle binary inputs A and B across fundamental logic gates and watch the live circuit traces and truth table respond.</p>
+                    </div>
+                    <div class="search-controls">
+                        <label for="logic-gate-select" class="skip-link">Choose logic gate</label>
+                        <select id="logic-gate-select" class="control-select" aria-label="Choose logic gate">
+                            <option value="XOR">Gate: XOR</option>
+                            <option value="AND">Gate: AND</option>
+                            <option value="OR">Gate: OR</option>
+                            <option value="NAND">Gate: NAND</option>
+                            <option value="NOR">Gate: NOR</option>
+                            <option value="XNOR">Gate: XNOR</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="logic-layout reveal">
+                    <div class="card" style="display:flex; flex-direction:column; gap:18px;">
+                        <div class="logic-switches">
+                            <button type="button" class="switch-btn on" id="switch-a" aria-pressed="true">INPUT A: 1</button>
+                            <button type="button" class="switch-btn" id="switch-b" aria-pressed="false">INPUT B: 0</button>
+                            <span class="led-pill on" id="logic-out-pill"><span class="led-bulb" aria-hidden="true"></span><span id="logic-out-text">OUT: 1 (HIGH)</span></span>
+                        </div>
+                        <div id="logic-svg-wrap"></div>
+                    </div>
+                    <div class="card">
+                        <div class="panel-header"><span class="mono-label">Truth Table</span><span class="mono-meta">Active row highlighted</span></div>
+                        <table class="truth-table">
+                            <thead><tr><th>A</th><th>B</th><th>OUT</th></tr></thead>
+                            <tbody id="logic-truth-body"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Live Local Webcam / Synthetic Sobel Edge Filter -->
+        <section class="section section-alt" id="sobel-lab">
+            <div class="container">
+                <div class="section-head-row reveal">
+                    <div class="section-head">
+                        <span class="section-eyebrow">CV-06 // REAL-TIME VISION</span>
+                        <h2 class="section-title">Browser Sobel 3&times;3 Edge Filter</h2>
+                        <p class="section-subtitle">Runs 100% locally on your device — zero uploads. Start your webcam to see live edge detection, or enjoy the synthetic animation.</p>
+                    </div>
+                    <div class="form-actions">
+                        <button type="button" class="btn btn-primary btn-sm" id="cam-start-btn">Try Live Camera</button>
+                        <button type="button" class="btn btn-secondary btn-sm" id="cam-stop-btn" hidden>Stop Camera</button>
+                    </div>
+                </div>
+
+                <div class="status-banner" id="cam-status" data-tone="info" style="margin-bottom:20px;">
+                    <span class="status-banner-left">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><line x1="12" y1="8" x2="12" y2="12"></line><line x1="12" y1="16" x2="12.01" y2="16"></line></svg>
+                        <span id="cam-status-text">Running synthetic geometry through the 3&times;3 Sobel kernel.</span>
+                    </span>
+                </div>
+
+                <div class="sobel-grid reveal">
+                    <div class="sobel-frame">
+                        <div class="sobel-caption">INPUT FRAME (LOCAL CANVAS)</div>
+                        <canvas id="sobel-src" class="sobel-canvas" width="320" height="240" aria-label="Input frame for edge detection"></canvas>
+                    </div>
+                    <div class="sobel-frame">
+                        <div class="sobel-caption">SOBEL GRADIENT MAGNITUDE OUTPUT</div>
+                        <canvas id="sobel-out" class="sobel-canvas" width="320" height="240" aria-label="Sobel 3x3 edge detection output"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="index.html" class="brand" aria-label="Mokshith Sri Tej — Back to home">
+                        <span class="brand-mark brand-mark-sm" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="8 6 2 12 8 18"></polyline><polyline points="16 6 22 12 16 18"></polyline><line x1="14" y1="4" x2="10" y2="20"></line></svg></span>
+                        <span>Mokshith Sri Tej<span class="brand-dot">.</span></span>
+                    </a>
+                    <p class="footer-about">B.Tech CSE (AI &amp; ML) undergraduate building real-time computer vision apps, ESP32/Arduino hardware, and modern web systems in Hyderabad, India.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Pages</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About &amp; Journey</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="lab.html">Engineering Lab</a></li>
+                        <li><a href="analytics.html">Live Analytics</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Connect</h3>
+                    <ul>
+                        <li><a href="mailto:mokshithsritejposimsetty@gmail.com">Email</a></li>
+                        <li><a href="tel:+917989739576">+91 79897 39576</a></li>
+                        <li><a href="https://github.com/MOKSHITHSRITEJ" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
+                        <li><a href="https://www.linkedin.com/in/mokshith-sri-tej-posimsetty-36904433a/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li>
+                        <li><a href="https://leetcode.com/u/Mokshith_2912/" target="_blank" rel="noopener noreferrer">LeetCode ↗</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; <span id="copyright-year">2026</span> Mokshith Sri Tej Posimsetty</span>
+                <div class="footer-meta">
+                    <span class="live-clock" data-live-clock>Hyderabad (IST)</span>
+                    <a href="Mokshith_Sri_Tej_Posimsetty_Resume.pdf" download="Mokshith_Sri_Tej_Posimsetty_Resume.pdf">Resume (PDF)</a>
+                    <a href="#top" class="back-top" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="19" x2="12" y2="5"></line><polyline points="5 12 12 5 19 12"></polyline></svg></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="app.js"></script>
+    <script src="lab.js"></script>
+    <script src="cnn-lab.js"></script>
+    <script src="persona.js"></script>
+    <script src="chatbot.js"></script>
+    <script src="terminal-resume.js"></script>
+</body>
+</html>

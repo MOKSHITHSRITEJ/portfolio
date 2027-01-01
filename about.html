@@ -1,112 +1,335 @@
-<html>
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
 <head>
-    
-    <title>ABOUT ME - PORTFOLIO</title>
-    <link rel="stylesheet" href="about.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About &amp; Journey — Mokshith Sri Tej Posimsetty</title>
+    <meta name="description" content="Learn about Mokshith Sri Tej Posimsetty's education at Sreenidhi University, technical skills, Student Council leadership, and 8+ hackathons and workshops.">
+    <meta name="theme-color" content="#09090B">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="About &amp; Journey — Mokshith Sri Tej Posimsetty">
+    <meta property="og:description" content="Education, campus leadership, technical toolkit, and hackathons/events timeline.">
+    <meta property="og:url" content="https://mokshithsritej.github.io/portfolio/about.html">
+    <link rel="canonical" href="https://mokshithsritej.github.io/portfolio/about.html">
+    <meta property="og:image" content="https://mokshithsritej.github.io/portfolio/assets/og-about.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://mokshithsritej.github.io/portfolio/assets/og-about.png">
+
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2309090B'/%3E%3Cpath d='M22 21L11 32l11 11M42 21l11 11-11 11M36 17L28 47' fill='none' stroke='%23DDBB6A' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body id="top">
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
 
-    <nav>
-        <a href="index.html">HOME</a>
-        <a href="about.html">ABOUT</a>
-    </nav>
+    <header class="site-header" id="site-header">
+        <div class="container nav-inner">
+            <a href="index.html" class="brand" aria-label="Mokshith Sri Tej Posimsetty — Home">
+                <span class="brand-mark" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="8 6 2 12 8 18"></polyline><polyline points="16 6 22 12 16 18"></polyline><line x1="14" y1="4" x2="10" y2="20"></line></svg>
+                </span>
+                <span>Mokshith<span class="brand-dot">.</span></span>
+            </a>
 
-    <div class="container">
-        
-        <section class="section">
-            <h1>About Me</h1>
-            <p>
-                Hi, I'm <strong>Mokshith Sri Tej</strong>, a <i>B.Tech 1st-year student at Sreenidhi University passionate about technology and coding. 
-                Skilled in Python, HTML, CSS, and C, I enjoy building real-world solutions.</i> 
-                I constantly explore modern tools, AI concepts, and creative problem-solving. 
-                Currently focusing on AI and software development, I develop personal projects to strengthen my technical expertise.
-            </p>
+            <nav class="nav-links" aria-label="Primary navigation">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link" aria-current="page">About</a>
+                <a href="projects.html" class="nav-link">Projects</a>
+                <a href="lab.html" class="nav-link">Lab</a>
+                <a href="analytics.html" class="nav-link">Analytics</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to light theme" title="Toggle theme">
+                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
+                    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                </button>
+                <a href="Mokshith_Sri_Tej_Posimsetty_Resume.pdf" class="btn btn-sm btn-outline nav-resume" download="Mokshith_Sri_Tej_Posimsetty_Resume.pdf">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                    <span>Resume</span>
+                </a>
+                <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+                    <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"></line><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="17" x2="20" y2="17"></line></svg>
+                    <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"></line><line x1="18" y1="6" x2="6" y2="18"></line></svg>
+                </button>
+            </div>
+        </div>
+
+        <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+            <nav class="container mobile-nav" aria-label="Mobile navigation">
+                <a href="index.html" class="mobile-link">Home</a>
+                <a href="about.html" class="mobile-link" aria-current="page">About</a>
+                <a href="projects.html" class="mobile-link">Projects</a>
+                <a href="lab.html" class="mobile-link">Lab</a>
+                <a href="analytics.html" class="mobile-link">Analytics</a>
+                <a href="contact.html" class="mobile-link">Contact</a>
+                <a href="Mokshith_Sri_Tej_Posimsetty_Resume.pdf" class="btn btn-primary mobile-resume" download="Mokshith_Sri_Tej_Posimsetty_Resume.pdf"><span>Download Resume (PDF)</span></a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="page-hero">
+            <div class="ambient-backdrop" aria-hidden="true"></div>
+            <div class="container">
+                <span class="section-eyebrow">02 / About &amp; Journey</span>
+                <h1 class="page-title">Background, skills &amp; campus leadership.</h1>
+                <p class="page-lead">A B.Tech Computer Science (AI &amp; ML) undergraduate in Hyderabad building practical systems across computer vision, embedded microcontrollers, and the web.</p>
+            </div>
         </section>
 
+        <!-- Narrative + Leadership -->
         <section class="section">
-            <h2>Education</h2>
-            <div class="grid-container">
-                <div class="card">
-                    <h3>B-Tech (CSE - AIML)</h3>
-                    <span class="date">2025 - 2029</span>
-                    <p>Sreenidhi University</p>
-                </div>
-                <div class="card">
-                    <h3>Intermediate</h3>
-                    <span class="date">2023 - 2025</span>
-                    <p>Sri Chaitanya</p>
-                </div>
-                <div class="card">
-                    <h3>Schooling</h3>
-                    <span class="date">2018 - 2023</span>
-                    <p>Sri Chaitanya</p>
+            <div class="container">
+                <div class="about-grid">
+                    <div class="about-story reveal">
+                        <span class="section-eyebrow">Story</span>
+                        <h2 class="section-title">From Python basics to real-world hardware &amp; AI.</h2>
+                        <p class="lead-text">I am Mokshith Sri Tej Posimsetty, pursuing a B.Tech in Computer Science and Engineering (Artificial Intelligence and Machine Learning) at Sreenidhi University (2025–2029).</p>
+                        <p>What excites me most is connecting software intelligence to tangible tools people actually use — training convolutional neural networks for plant disease detection, streaming real-time sign-language predictions over Wi-Fi to an ESP32 OLED display, or automating attendance with QR codes and Flask.</p>
+                        <p>Outside coursework, I attend hackathons, workshops, and industry sessions across Hyderabad while helping lead technical initiatives on campus through the Student Council and Innovators Loft Club.</p>
+                        <div class="hero-cta" style="margin-top:24px; margin-bottom:0;">
+                            <a href="Mokshith_Sri_Tej_Posimsetty_Resume.pdf" class="btn btn-primary" download="Mokshith_Sri_Tej_Posimsetty_Resume.pdf"><span>Download Resume (PDF)</span></a>
+                            <button type="button" class="btn btn-secondary" data-open-resume><span>Preview ATS Resume</span></button>
+                        </div>
+                    </div>
+
+                    <aside class="leadership-panel reveal" aria-label="Leadership roles">
+                        <div class="panel-header">
+                            <span class="mono-label">Leadership &amp; Activities</span>
+                            <span class="mono-meta">Sreenidhi University</span>
+                        </div>
+                        <ul class="leadership-list">
+                            <li class="leadership-item">
+                                <span class="role-index">01</span>
+                                <div>
+                                    <h3>Technical Head</h3>
+                                    <p>Student Council, Technical Division &middot; Sreenidhi University</p>
+                                </div>
+                            </li>
+                            <li class="leadership-item">
+                                <span class="role-index">02</span>
+                                <div>
+                                    <h3>Executive Member</h3>
+                                    <p>Innovators Loft Club &middot; Sreenidhi University</p>
+                                </div>
+                            </li>
+                            <li class="leadership-item">
+                                <span class="role-index">03</span>
+                                <div>
+                                    <h3>Build-A-Thon Organizer</h3>
+                                    <p>Certificate of Appreciation &middot; Sreenidhi University (Mar 2026)</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </aside>
                 </div>
             </div>
         </section>
 
-        <section class="section">
-            <h2>Technical Skills</h2>
-            <div>
-                <span class="skill-tag">Python</span>
-                <span class="skill-tag">C Programming</span>
-                <span class="skill-tag">HTML</span>
-                <span class="skill-tag">CSS</span>
-                <span class="skill-tag">JAVASCRIPT</span>
-                <span class="skill-tag">MS Office</span>
-                <span class="skill-tag">Artificial Intelligence</span>
-                <span class="skill-tag">Machine Learning</span>
-            </div>
-        </section>
-
-        <section class="section">
-            <h2>Projects</h2>
-            <div class="grid-container">
-                
-                <div class="card1">
-                    <h3>Smart Attendance System</h3>
-                    <p>
-                        Automated attendance marking using Python and OpenCV by scanning QR codes. 
-                        Implemented both automatic and manual modes to reduce manual errors and ensure flexibility.
-                    </p>
-                    <a href="https://github.com/MOKSHITHSRITEJ/SMART-ATTENDANCE-SYSTEM" class="github-btn" target="_blank">View on GitHub</a>
-                </div>            
-                <div class="card">
-                    <h3>PHYTON</h3>
-                    <p>
-                        An AI based Plant disease detection system that identifies plant diseases using a trained model. 
-                        Built with Python, OpenCV, and TensorFlow, it provides accurate results and helps farmers to choose 
-                        the right crop depending upon the season,weather, climate and soil conditions.It also gives the treatment
-                        based on which type of disease that the crop is having.It is based on CNN(convolutional neural network)
-                        model.
-                    </p>
-                    <a href="https://github.com/MOKSHITHSRITEJ/PHYTON" class="github-btn" target="_blank">View on GitHub</a>
+        <!-- Technical Skills -->
+        <section class="section section-alt">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-eyebrow">Toolkit</span>
+                    <h2 class="section-title">Technical skills</h2>
+                    <p class="section-subtitle">Tools and foundations used across my projects, labs, and hackathons.</p>
                 </div>
 
-                 <div class="card">
-                    <h3>RESUME</h3>
-                    <p>
-                        This is my short rseume you can download by clicking on download button.
-                    </p>
-                    <a href="Mokshith_Sri_Tej_Posimsetty_Resume.pdf" class="github-btn" target="_blank" download="Mokshith_resume">DOWNLOAD</a>
+                <div class="grid-2">
+                    <div class="skill-group reveal">
+                        <h3 class="skill-group-title">Embedded Systems</h3>
+                        <ul class="tag-cloud">
+                            <li>ESP32</li>
+                            <li>Arduino Uno R3</li>
+                            <li>Wi-Fi</li>
+                            <li>OLED Displays</li>
+                            <li>Sensors</li>
+                            <li>Basic Electronics</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-group reveal">
+                        <h3 class="skill-group-title">Programming</h3>
+                        <ul class="tag-cloud">
+                            <li>Python</li>
+                            <li>C</li>
+                            <li>Java</li>
+                            <li>JavaScript</li>
+                            <li>SQL</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-group reveal">
+                        <h3 class="skill-group-title">Computer Vision &amp; AI</h3>
+                        <ul class="tag-cloud">
+                            <li>OpenCV</li>
+                            <li>TensorFlow.js</li>
+                            <li>Image Classification</li>
+                            <li>CNNs</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-group reveal">
+                        <h3 class="skill-group-title">Software &amp; Data</h3>
+                        <ul class="tag-cloud">
+                            <li>Flask</li>
+                            <li>REST APIs</li>
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>NumPy</li>
+                            <li>pandas</li>
+                            <li>GitHub</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-group skill-group-wide reveal">
+                        <h3 class="skill-group-title">Productivity Tools</h3>
+                        <ul class="tag-cloud">
+                            <li>MS Word</li>
+                            <li>MS Excel</li>
+                            <li>MS PowerPoint</li>
+                        </ul>
+                    </div>
                 </div>
             </div>
         </section>
 
+        <!-- Education & Events Timeline -->
         <section class="section">
-            <h2>Workshops & Events</h2>
-            <div class="card">
-                <h3>AIML Workshop at IIT Hyderabad</h3>
-                <span class="date">April 13-14, 2024</span>
-                <p>Attended the Remarkskill AIML Workshop. Gained practical industry-required knowledge and built a professional network.</p>
+            <div class="container">
+                <div class="journey-grid">
+                    <div class="reveal">
+                        <h2 class="col-heading"><span class="heading-dot" aria-hidden="true"></span>Education</h2>
+                        <ol class="timeline">
+                            <li class="timeline-item">
+                                <span class="timeline-date">2025 – 2029 (Expected)</span>
+                                <h4>B.Tech in Computer Science &amp; Engineering (AI &amp; ML)</h4>
+                                <p class="timeline-org">Sreenidhi University &middot; Hyderabad, India</p>
+                            </li>
+                            <li class="timeline-item">
+                                <span class="timeline-date">2023 – 2025</span>
+                                <h4>Intermediate</h4>
+                                <p class="timeline-org">Sri Chaitanya Junior College &middot; Hyderabad, India</p>
+                                <span class="timeline-badge">96.3%</span>
+                            </li>
+                            <li class="timeline-item">
+                                <span class="timeline-date">2023</span>
+                                <h4>Schooling</h4>
+                                <p class="timeline-org">Sri Chaitanya Techno School &middot; Hyderabad, India</p>
+                                <span class="timeline-badge">9.3 CGPA</span>
+                            </li>
+                        </ol>
+                    </div>
+
+                    <div class="reveal">
+                        <h2 class="col-heading"><span class="heading-dot" aria-hidden="true"></span>Hackathons, Workshops &amp; Events</h2>
+                        <ol class="events-list">
+                            <li class="event-row">
+                                <span class="event-date">24 Oct 2026</span>
+                                <div class="event-detail"><h4>Google DevFest 2026</h4><p>JRC Convention, Hyderabad</p></div>
+                            </li>
+                            <li class="event-row">
+                                <span class="event-date">8 Aug 2026</span>
+                                <div class="event-detail"><h4>Town Hall with Pawan Kumar Chandana (CEO, Skyroot)</h4><p>Student Tribe</p></div>
+                            </li>
+                            <li class="event-row">
+                                <span class="event-date">4 Apr 2026</span>
+                                <div class="event-detail"><h4>AI/ML Workshop and Hackathon</h4><p>BITS Pilani, Hyderabad Campus</p></div>
+                            </li>
+                            <li class="event-row">
+                                <span class="event-date">28 Mar 2026</span>
+                                <div class="event-detail"><h4>INSPIRA Ideathon</h4><p>IIT Hyderabad &middot; Memory management concept</p></div>
+                            </li>
+                            <li class="event-row">
+                                <span class="event-date">7 Mar 2026</span>
+                                <div class="event-detail"><h4>Build-A-Thon Volunteer</h4><p>Sreenidhi University &middot; Certificate of Appreciation</p></div>
+                            </li>
+                            <li class="event-row">
+                                <span class="event-date">27 Feb 2026</span>
+                                <div class="event-detail"><h4>Mobile App Development Workshop</h4><p>Sreenidhi University &middot; Participant</p></div>
+                            </li>
+                            <li class="event-row">
+                                <span class="event-date">30–31 Jan 2026</span>
+                                <div class="event-detail"><h4>Data Dynamos 24-Hour Hackathon</h4><p>Anurag University &middot; Plant disease detection</p></div>
+                            </li>
+                            <li class="event-row">
+                                <span class="event-date">13–14 Apr 2024</span>
+                                <div class="event-detail"><h4>AI/ML Workshop</h4><p>Remarkskill at IIT Hyderabad &middot; Participant</p></div>
+                            </li>
+                        </ol>
+                    </div>
+                </div>
             </div>
         </section>
 
-        <section class="section" style="text-align: center; margin-top: 80px;">
-            <h2>Get In Touch</h2>
-            <p>New Bowenpally, Hyderabad</p>
-            <p style="color: var(--primary-gold);">📱+91 7989739576</p>
-           <p ><a href="https://mail.google.com/mail/u/0/#inbox?compose=GTvVlcSDXXxpvvrkHPQNjGmCTmjbPqvQbHpSBzTVWMCnxNlbdctbhhQPsMHDbWTHhjGHLMzvldzML" style="color: var(--primary-gold); text-decoration:none" target="_blank">✉️mokshithsritejposimsetty@gmail.com</a></p>
-        </section>
-    </div>
+        <!-- Hanging Punctuation Note -->
+        <!-- <section class="section section-alt">
+            <div class="container">
+                <div class="quote-band reveal">
+                    <blockquote class="pull-quote">
+                        <p>Learning happens fastest when you ship something real, put it in front of people, measure what breaks, and improve it the same week.</p>
+                        <footer>&mdash; Working philosophy &middot; Hyderabad, India</footer>
+                    </blockquote>
+                </div>
+            </div>
+        </section> -->
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="index.html" class="brand" aria-label="Mokshith Sri Tej — Back to home">
+                        <span class="brand-mark brand-mark-sm" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="8 6 2 12 8 18"></polyline><polyline points="16 6 22 12 16 18"></polyline><line x1="14" y1="4" x2="10" y2="20"></line></svg></span>
+                        <span>Mokshith Sri Tej<span class="brand-dot">.</span></span>
+                    </a>
+                    <p class="footer-about">B.Tech CSE (AI &amp; ML) undergraduate building real-time computer vision apps, ESP32/Arduino hardware, and modern web systems in Hyderabad, India.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Pages</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About &amp; Journey</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="lab.html">Engineering Lab</a></li>
+                        <li><a href="analytics.html">Live Analytics</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Connect</h3>
+                    <ul>
+                        <li><a href="mailto:mokshithsritejposimsetty@gmail.com">Email</a></li>
+                        <li><a href="tel:+917989739576">+91 79897 39576</a></li>
+                        <li><a href="https://github.com/MOKSHITHSRITEJ" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
+                        <li><a href="https://www.linkedin.com/in/mokshith-sri-tej-posimsetty-36904433a/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li>
+                        <li><a href="https://leetcode.com/u/Mokshith_2912/" target="_blank" rel="noopener noreferrer">LeetCode ↗</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; <span id="copyright-year">2026</span> Mokshith Sri Tej Posimsetty</span>
+                <div class="footer-meta">
+                    <span class="live-clock" data-live-clock>Hyderabad (IST)</span>
+                    <a href="Mokshith_Sri_Tej_Posimsetty_Resume.pdf" download="Mokshith_Sri_Tej_Posimsetty_Resume.pdf">Resume (PDF)</a>
+                    <a href="#top" class="back-top" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="19" x2="12" y2="5"></line><polyline points="5 12 12 5 19 12"></polyline></svg></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="app.js"></script>
+    <script src="persona.js"></script>
+    <script src="chatbot.js"></script>
+    <script src="terminal-resume.js"></script>
 </body>
 </html>

@@ -1,61 +1,642 @@
-<html>
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
 <head>
-    <title>HOME - PORTFOLIO</title>
-    <link rel="stylesheet" href="Home.css">
-</head>
-<body>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mokshith Sri Tej Posimsetty — AI/ML &amp; Embedded Systems Portfolio</title>
+    <meta name="description" content="Portfolio of Mokshith Sri Tej Posimsetty — B.Tech CSE (AI &amp; ML) student at Sreenidhi University building real-time computer vision apps, ESP32/Arduino IoT hardware, and modern web interfaces.">
+    <meta name="author" content="Mokshith Sri Tej Posimsetty">
+    <meta name="theme-color" content="#09090B">
 
-    <header>
-        <div class="header-left-group">
-            <img src="/IMAGES/CODE-LOGO.png" alt="code logo" class="logo-img">
-            
-            <div class="header-text" id="text-container">
-                Hi! I am MOKSHITH SRI TEJ <br>
-                a <span id="dynamic-text">Passionate python programmer</span> <br>
-                studying @ sreenidhi university
-                <br>
-                <a href="about.html" class="about-btn" target="_blank">ABOUT ME</a>
-                
-                <div class="social-icons">
-                    <a href="https://github.com/MOKSHITHSRITEJ" target="_blank" class="social-link" title="GitHub">
-                        <svg viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+    <!-- Open Graph & Preview Image -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Mokshith Sri Tej Posimsetty — Engineering Portfolio">
+    <meta property="og:description" content="Real-time computer vision, ESP32/Arduino IoT hardware, live GitHub analytics, and responsive web builds.">
+    <meta property="og:url" content="https://mokshithsritej.github.io/portfolio/">
+    <link rel="canonical" href="https://mokshithsritej.github.io/portfolio/">
+    <meta property="og:image" content="https://mokshithsritej.github.io/portfolio/assets/og-home.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Mokshith Sri Tej Posimsetty — Engineering Portfolio">
+    <meta name="twitter:description" content="Real-time computer vision, ESP32/Arduino IoT hardware, live GitHub analytics, and responsive web builds.">
+    <meta name="twitter:image" content="https://mokshithsritej.github.io/portfolio/assets/og-home.png">
+
+    <!-- Favicon & App Icon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2309090B'/%3E%3Cpath d='M22 21L11 32l11 11M42 21l11 11-11 11M36 17L28 47' fill='none' stroke='%23DDBB6A' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+    <!-- Header -->
+    <header class="site-header" id="site-header">
+        <div class="container nav-inner">
+            <a href="index.html" class="brand" aria-label="Mokshith Sri Tej Posimsetty — Home">
+                <span class="brand-mark" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <polyline points="8 6 2 12 8 18"></polyline>
+                        <polyline points="16 6 22 12 16 18"></polyline>
+                        <line x1="14" y1="4" x2="10" y2="20"></line>
+                    </svg>
+                </span>
+                <span>Mokshith<span class="brand-dot">.</span></span>
+            </a>
+
+            <nav class="nav-links" aria-label="Primary navigation">
+                <a href="index.html" class="nav-link" aria-current="page">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="projects.html" class="nav-link">Projects</a>
+                <a href="lab.html" class="nav-link">Lab</a>
+                <a href="analytics.html" class="nav-link">Analytics</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to light theme" title="Toggle theme">
+                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="4"></circle>
+                        <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+                    </svg>
+                    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+
+                <a href="Mokshith_Sri_Tej_Posimsetty_Resume.pdf" class="btn btn-sm btn-outline nav-resume" download="Mokshith_Sri_Tej_Posimsetty_Resume.pdf">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                        <polyline points="7 10 12 15 17 10"></polyline>
+                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                    </svg>
+                    <span>Resume</span>
+                </a>
+
+                <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+                    <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                        <line x1="4" y1="7" x2="20" y2="7"></line>
+                        <line x1="4" y1="12" x2="20" y2="12"></line>
+                        <line x1="4" y1="17" x2="20" y2="17"></line>
+                    </svg>
+                    <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+            <nav class="container mobile-nav" aria-label="Mobile navigation">
+                <a href="index.html" class="mobile-link" aria-current="page">Home</a>
+                <a href="about.html" class="mobile-link">About</a>
+                <a href="projects.html" class="mobile-link">Projects</a>
+                <a href="lab.html" class="mobile-link">Lab</a>
+                <a href="analytics.html" class="mobile-link">Analytics</a>
+                <a href="contact.html" class="mobile-link">Contact</a>
+                <a href="Mokshith_Sri_Tej_Posimsetty_Resume.pdf" class="btn btn-primary mobile-resume" download="Mokshith_Sri_Tej_Posimsetty_Resume.pdf">
+                    <span>Download Resume (PDF)</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main">
+        <!-- Hero -->
+        <section class="hero" aria-label="Introduction">
+            <div class="ambient-backdrop" aria-hidden="true"></div>
+            <canvas class="hero-mesh" id="hero-mesh" aria-hidden="true"></canvas>
+            <div class="container">
+                <div class="hero-grid">
+                    <div class="hero-content">
+                        <div class="eyebrow-pill">
+                            <span class="status-dot" aria-hidden="true"></span>
+                            <span>Hyderabad, India &middot; B.Tech CSE (AI &amp; ML)</span>
+                        </div>
+
+                        <h1 class="hero-title">
+                            Mokshith Sri Tej
+                            <span class="hero-surname">Posimsetty</span>
+                        </h1>
+
+                        <p class="hero-role" aria-live="polite">
+                            <span class="role-prefix">&gt;</span>
+                            <span id="dynamic-role">Building AI &amp; computer vision systems</span>
+                            <span class="role-cursor" aria-hidden="true"></span>
+                        </p>
+
+                        <p class="hero-summary">
+                            Undergraduate engineer at Sreenidhi University building real-time computer vision models, ESP32/Arduino IoT devices, and responsive web applications backed by clean code.
+                        </p>
+
+                        <div class="hero-cta">
+                            <a href="projects.html" class="btn btn-primary">
+                                <span>Explore Projects</span>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </a>
+                            <a href="analytics.html" class="btn btn-secondary">
+                                <span>Live Analytics</span>
+                            </a>
+                        </div>
+
+                        <div class="hero-socials" aria-label="Profiles and direct contact">
+                            <a href="https://github.com/MOKSHITHSRITEJ" target="_blank" rel="noopener noreferrer" class="social-pill">
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                                <span>GitHub</span>
+                            </a>
+                            <a href="https://www.linkedin.com/in/mokshith-sri-tej-posimsetty-36904433a/" target="_blank" rel="noopener noreferrer" class="social-pill">
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                                <span>LinkedIn</span>
+                            </a>
+                            <a href="https://leetcode.com/u/Mokshith_2912/" target="_blank" rel="noopener noreferrer" class="social-pill">
+                                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.483 0a1.6 1.6 0 0 0-1.132.468L2.836 10.983a1.6 1.6 0 0 0 0 2.263l9.515 9.515a1.6 1.6 0 0 0 2.263 0l2.122-2.122a1.6 1.6 0 0 0 0-2.263l-7.393-7.393 7.393-7.393a1.6 1.6 0 0 0 0-2.263L14.614.468A1.6 1.6 0 0 0 13.483 0zM9.515 12l5.657 5.657-1.414 1.414L6.687 12l7.071-7.071 1.414 1.414L9.515 12z"/></svg>
+                                <span>LeetCode</span>
+                            </a>
+                            <a href="mailto:mokshithsritejposimsetty@gmail.com" class="social-pill">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"></rect><polyline points="22,6 12,13 2,6"></polyline></svg>
+                                <span>Email</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- PCB Signal Trace Bridge -->
+                    <svg id="pcb-bridge" class="pcb-bridge" viewBox="0 0 110 90" fill="none" aria-hidden="true">
+                        <path d="M0 24 H34 L50 40 H110" stroke="var(--accent-border)" stroke-width="1.5"/>
+                        <path d="M0 45 H110" stroke="var(--border-strong)" stroke-width="1.5" stroke-dasharray="4 4"/>
+                        <path d="M0 66 H34 L50 50 H110" stroke="var(--accent-border)" stroke-width="1.5"/>
+                        <circle cx="8" cy="24" r="3" fill="var(--accent)"/>
+                        <circle cx="8" cy="66" r="3" fill="var(--accent)"/>
+                        <circle class="pcb-pulse-dot" cx="12" cy="45" r="3.5"/>
+                    </svg>
+
+                    <div class="hero-visual">
+                        <section class="workbench" id="hero-workbench" aria-label="Interactive Engineering Workbench">
+                            <span class="frame-corner frame-tl" aria-hidden="true"></span>
+                            <span class="frame-corner frame-tr" aria-hidden="true"></span>
+                            <span class="frame-corner frame-bl" aria-hidden="true"></span>
+                            <span class="frame-corner frame-br" aria-hidden="true"></span>
+
+                            <div class="wb-header">
+                                <div class="wb-tabs" role="tablist" aria-label="Interactive showcase modes">
+                                    <button type="button" role="tab" class="wb-tab active" data-wb-tab="asl" aria-selected="true" aria-controls="panel-asl">ASL OLED</button>
+                                    <button type="button" role="tab" class="wb-tab" data-wb-tab="gate" aria-selected="false" aria-controls="panel-gate" tabindex="-1">Smart Gate</button>
+                                    <button type="button" role="tab" class="wb-tab" data-wb-tab="orbit" aria-selected="false" aria-controls="panel-orbit" tabindex="-1">Orbit</button>
+                                    <button type="button" role="tab" class="wb-tab" data-wb-tab="github" aria-selected="false" aria-controls="panel-github" tabindex="-1">GitHub</button>
+                                </div>
+                                <span class="wb-tag">Try It Live</span>
+                            </div>
+
+                            <!-- Panel 1: Interactive ASL -> ESP32 OLED Demo -->
+                            <div class="wb-panel" id="panel-asl" data-wb-panel="asl" role="tabpanel">
+                                <div class="oled-bezel">
+                                    <div class="oled-topbar">
+                                        <span>ESP32 SSD1306 &middot; SIMULATED</span>
+                                        <span id="oled-latency">38 ms</span>
+                                    </div>
+                                    <div class="oled-screen-grid" aria-live="polite">
+                                        <div class="oled-char-box" id="oled-char">H</div>
+                                        <div class="oled-readout">
+                                            <div class="oled-word" id="oled-word">HELLO</div>
+                                            <div class="oled-status" id="oled-status">TX WI-FI &rarr; ESP32...</div>
+                                        </div>
+                                    </div>
+                                    <div class="tx-bus" aria-hidden="true">
+                                        <div class="tx-packet" id="oled-packet"></div>
+                                    </div>
+                                </div>
+
+                                <div class="wb-input-row">
+                                    <label for="asl-demo-input" class="skip-link">Stream custom word to OLED demo</label>
+                                    <input type="text" id="asl-demo-input" class="wb-input" maxlength="12" placeholder="Type A–Z / 0–9..." autocomplete="off">
+                                    <button type="button" class="btn btn-sm btn-outline" id="asl-clear-btn">Clear</button>
+                                </div>
+
+                                <div class="wb-presets" aria-label="Preset words to stream">
+                                    <button type="button" class="preset-chip" data-asl-word="HELLO">HELLO</button>
+                                    <button type="button" class="preset-chip" data-asl-word="ESP32">ESP32</button>
+                                    <button type="button" class="preset-chip" data-asl-word="AI ML">AI ML</button>
+                                    <button type="button" class="preset-chip" data-asl-word="CODE">CODE</button>
+                                </div>
+                            </div>
+
+                            <!-- Panel 2: Interactive Smart Parking Gate Simulator -->
+                            <div class="wb-panel" id="panel-gate" data-wb-panel="gate" role="tabpanel" hidden>
+                                <div class="oled-bezel">
+                                    <div class="oled-topbar">
+                                        <span>ARDUINO UNO R3 &middot; 4 IR SENSORS</span>
+                                        <span>SIMULATED</span>
+                                    </div>
+                                    <div class="oled-word" id="gate-oled-text" style="color:#DDBB6A; padding:6px 0; text-align:center;">FREE: [ 2 ]</div>
+                                </div>
+
+                                <div class="parking-bays" role="group" aria-label="Toggle parking bay occupancy">
+                                    <button type="button" class="bay-btn occupied" data-bay-idx="0" aria-pressed="true">
+                                        <span class="bay-id">SLOT 01</span>
+                                        <span class="bay-state">FULL</span>
+                                    </button>
+                                    <button type="button" class="bay-btn" data-bay-idx="1" aria-pressed="false">
+                                        <span class="bay-id">SLOT 02</span>
+                                        <span class="bay-state">OPEN</span>
+                                    </button>
+                                    <button type="button" class="bay-btn occupied" data-bay-idx="2" aria-pressed="true">
+                                        <span class="bay-id">SLOT 03</span>
+                                        <span class="bay-state">FULL</span>
+                                    </button>
+                                </div>
+
+                                <div class="gate-strip">
+                                    <div class="gate-visual">
+                                        <svg class="gate-svg" viewBox="0 0 96 44" fill="none" aria-hidden="true">
+                                            <rect x="6" y="22" width="16" height="20" rx="3" fill="var(--surface)" stroke="var(--border-strong)" stroke-width="1.5"/>
+                                            <g id="servo-gate-arm">
+                                                <line x1="14" y1="32" x2="78" y2="32" stroke="var(--accent)" stroke-width="4" stroke-linecap="round"/>
+                                            </g>
+                                            <circle cx="14" cy="32" r="3.5" fill="var(--accent)"/>
+                                        </svg>
+                                        <span class="gate-status-label" id="gate-state-label" data-open="true">GATE OPEN &middot; 1/3 free</span>
+                                    </div>
+                                    <span class="mono" style="font-size:0.7rem; color:var(--text-muted);">Tap slots</span>
+                                </div>
+                            </div>
+
+                            <!-- Panel 3: Live ISS Orbit Mini-Tracker -->
+                            <div class="wb-panel" id="panel-orbit" data-wb-panel="orbit" role="tabpanel" hidden>
+                                <div class="oled-bezel" style="padding:10px 12px;">
+                                    <div class="oled-topbar">
+                                        <span>ISS &middot; NORAD 25544</span>
+                                        <span id="wb-iss-source">Syncing...</span>
+                                    </div>
+                                    <svg viewBox="0 0 320 116" class="schematic" style="aspect-ratio:320/116; border-radius:6px; background:#050507;" aria-label="Mini ISS ground track position">
+                                        <g stroke="rgba(211,211,213,0.12)" stroke-width="1">
+                                            <line x1="0" y1="58" x2="320" y2="58" stroke-dasharray="3 3"/>
+                                            <line x1="160" y1="0" x2="160" y2="116" stroke-dasharray="3 3"/>
+                                            <line x1="80" y1="0" x2="80" y2="116"/>
+                                            <line x1="240" y1="0" x2="240" y2="116"/>
+                                        </g>
+                                        <circle cx="230" cy="47" r="2.2" fill="#B4B4BC"/>
+                                        <text x="235" y="49" fill="#8C8C96" font-family="JetBrains Mono" font-size="7">HYD</text>
+                                        <circle id="wb-iss-ring" cx="160" cy="58" r="10" fill="rgba(221,187,106,0.14)" stroke="#DDBB6A" stroke-opacity="0.6"/>
+                                        <circle id="wb-iss-dot" cx="160" cy="58" r="3.6" fill="#DDBB6A"/>
+                                    </svg>
+                                </div>
+                                <div class="wb-gh-kpis">
+                                    <div class="wb-gh-box"><span class="wb-gh-val" id="wb-iss-lat" style="font-size:1.12rem;">--</span><span class="wb-gh-lbl">Latitude</span></div>
+                                    <div class="wb-gh-box"><span class="wb-gh-val" id="wb-iss-lon" style="font-size:1.12rem;">--</span><span class="wb-gh-lbl">Longitude</span></div>
+                                </div>
+                                <div class="wb-gh-latest">
+                                    <span class="mono" style="font-size:0.74rem; color:var(--text-secondary);">ALT <strong id="wb-iss-alt" style="color:var(--accent);">--</strong> &middot; VEL <strong id="wb-iss-vel" style="color:var(--accent);">--</strong></span>
+                                    <a href="lab.html#iss-lab">Full Lab &rarr;</a>
+                                </div>
+                            </div>
+
+                            <!-- Panel 4: Live GitHub Telemetry Mini-Card -->
+                            <div class="wb-panel" id="panel-github" data-wb-panel="github" role="tabpanel" hidden>
+                                <div class="wb-gh-kpis">
+                                    <div class="wb-gh-box">
+                                        <span class="wb-gh-val" id="wb-gh-repos">7</span>
+                                        <span class="wb-gh-lbl">Public repos</span>
+                                    </div>
+                                    <div class="wb-gh-box">
+                                        <span class="wb-gh-val" id="wb-gh-stars">3</span>
+                                        <span class="wb-gh-lbl">Total stars</span>
+                                    </div>
+                                </div>
+
+                                <div>
+                                    <div class="oled-topbar" style="margin-bottom:8px; color:var(--text-muted);">
+                                        <span>LANGUAGE MIX</span>
+                                        <span id="wb-gh-source">Syncing...</span>
+                                    </div>
+                                    <div class="wb-lang-bar" id="wb-gh-langbar" aria-label="Language distribution bar"></div>
+                                    <ul class="wb-legend" id="wb-gh-legend" style="margin-top:10px;"></ul>
+                                </div>
+
+                                <div class="wb-gh-latest">
+                                    <div>
+                                        <div class="contact-label">Latest Push</div>
+                                        <a id="wb-gh-latest" href="https://github.com/MOKSHITHSRITEJ" target="_blank" rel="noopener noreferrer">portfolio</a>
+                                    </div>
+                                    <span class="mono" id="wb-gh-date" style="font-size:0.72rem; color:var(--text-muted);">Synced</span>
+                                </div>
+                            </div>
+
+                            <div class="wb-foot">
+                                <span id="home-sync-status">Checking live GitHub...</span>
+                                <a href="analytics.html">Full Analytics &rarr;</a>
+                            </div>
+                        </section>
+                    </div>
+                </div>
+
+                <!-- Live GitHub Telemetry Strip (Zero CLS reserved heights) -->
+                <div class="metrics-strip reveal" data-home-github aria-label="Live GitHub metrics">
+                    <div class="metric-item">
+                        <span class="metric-value" id="home-repos-count">7</span>
+                        <span class="metric-label">Public GitHub repositories</span>
+                    </div>
+                    <div class="metric-item">
+                        <span class="metric-value" id="home-stars-count">3</span>
+                        <span class="metric-label">Total GitHub stars</span>
+                    </div>
+                    <div class="metric-item">
+                        <span class="metric-value" id="home-followers-count">13</span>
+                        <span class="metric-label">GitHub followers</span>
+                    </div>
+                    <div class="metric-item">
+                        <span class="metric-value">30–50 ms</span>
+                        <span class="metric-label">Live ASL inference latency</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Core Focus -->
+        <section class="section section-alt">
+            <div class="container">
+                <div class="section-head-row reveal">
+                    <div class="section-head">
+                        <span class="section-eyebrow">SYS-01 // FOCUS</span>
+                        <h2 class="section-title">What I build &amp; explore</h2>
+                        <p class="section-subtitle">Three disciplines I combine across coursework, 24-hour hackathons, and hardware prototypes.</p>
+                    </div>
+                    <a href="about.html" class="btn btn-outline btn-sm">
+                        <span>Full Background</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
                     </a>
-                    <a href="https://www.linkedin.com/in/mokshith-sri-tej-posimsetty-36904433a/" target="_blank" class="social-link" title="LinkedIn">
-                        <svg viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                </div>
+
+                <div class="grid-3">
+                    <article class="focus-card reveal">
+                        <div class="focus-top">
+                            <div class="focus-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                    <circle cx="12" cy="12" r="3"></circle>
+                                    <path d="M12 2v3M12 19v3M4.22 4.22l2.12 2.12M17.66 17.66l2.12 2.12M2 12h3M19 12h3M4.22 19.78l2.12-2.12M17.66 6.34l2.12-2.12"></path>
+                                </svg>
+                            </div>
+                            <span class="card-num">01</span>
+                        </div>
+                        <h3>Python, AI &amp; Vision</h3>
+                        <p>Training convolutional neural networks and real-time OpenCV pipelines for sign-language recognition and plant disease diagnosis.</p>
+                        <div class="mini-tags">
+                            <span>Python</span>
+                            <span>OpenCV</span>
+                            <span>CNNs</span>
+                        </div>
+                    </article>
+
+                    <article class="focus-card reveal">
+                        <div class="focus-top">
+                            <div class="focus-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="6" y="6" width="12" height="12" rx="2"></rect>
+                                    <rect x="9" y="9" width="6" height="6"></rect>
+                                    <path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"></path>
+                                </svg>
+                            </div>
+                            <span class="card-num">02</span>
+                        </div>
+                        <h3>Embedded Systems &amp; IoT</h3>
+                        <p>Connecting microcontrollers, IR sensors, servos, and OLED screens over Wi-Fi to turn sensor streams into responsive devices.</p>
+                        <div class="mini-tags">
+                            <span>ESP32</span>
+                            <span>Arduino Uno R3</span>
+                            <span>OLED</span>
+                        </div>
+                    </article>
+
+                    <article class="focus-card reveal">
+                        <div class="focus-top">
+                            <div class="focus-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+                                    <line x1="3" y1="9" x2="21" y2="9"></line>
+                                    <polyline points="8 13 6 15 8 17"></polyline>
+                                    <polyline points="16 13 18 15 16 17"></polyline>
+                                </svg>
+                            </div>
+                            <span class="card-num">03</span>
+                        </div>
+                        <h3>Web &amp; Backend Systems</h3>
+                        <p>Crafting fast, accessible HTML/CSS/JS interfaces and Flask REST backends for QR attendance, dashboards, and event portals.</p>
+                        <div class="mini-tags">
+                            <span>HTML &amp; CSS</span>
+                            <span>JavaScript</span>
+                            <span>Flask</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Projects Preview -->
+        <section class="section">
+            <div class="container">
+                <div class="section-head-row reveal">
+                    <div class="section-head">
+                        <span class="section-eyebrow">SYS-02 // FEATURED WORK</span>
+                        <h2 class="section-title">Selected systems</h2>
+                        <p class="section-subtitle">Two flagship builds combining computer vision, hardware, and real-time responsiveness.</p>
+                    </div>
+                    <a href="projects.html" class="btn btn-primary btn-sm">
+                        <span>View All 6+ Builds</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
                     </a>
-                    <a href="mailto:mokshithsritejposimsetty@gmail.com" class="social-link" title="Email Me">
-                        <svg viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                </div>
+
+                <div class="projects-grid">
+                    <article class="project-card reveal">
+                        <div class="project-preview" aria-hidden="true">
+                            <svg class="schematic" viewBox="0 0 360 160" fill="none">
+                                <rect x="24" y="50" width="68" height="60" rx="8" stroke="currentColor" stroke-opacity="0.32" fill="var(--surface-elevated)"/>
+                                <circle cx="58" cy="76" r="12" stroke="var(--accent)" stroke-width="1.8"/>
+                                <circle cx="58" cy="76" r="4.5" fill="var(--accent)"/>
+                                <text x="58" y="101" text-anchor="middle" fill="currentColor" fill-opacity="0.7" font-family="JetBrains Mono" font-size="8">LIVE CAM</text>
+                                <line x1="92" y1="80" x2="128" y2="80" stroke="var(--accent)" stroke-width="1.5" stroke-dasharray="3 3"/>
+                                <rect x="131" y="38" width="96" height="84" rx="8" stroke="var(--accent)" stroke-opacity="0.65" fill="var(--surface-elevated)"/>
+                                <text x="179" y="60" text-anchor="middle" fill="var(--accent)" font-family="JetBrains Mono" font-size="8.5" font-weight="600">36-CLASS CNN</text>
+                                <text x="179" y="78" text-anchor="middle" fill="currentColor" fill-opacity="0.88" font-family="JetBrains Mono" font-size="11" font-weight="600">A–Z / 0–9</text>
+                                <rect x="148" y="90" width="62" height="20" rx="4" fill="var(--accent-soft)" stroke="var(--accent)" stroke-opacity="0.38"/>
+                                <text x="179" y="103" text-anchor="middle" fill="var(--accent)" font-family="JetBrains Mono" font-size="8.5">30–50 ms</text>
+                                <path d="M236 72 Q244 65 252 72" stroke="var(--accent)" stroke-opacity="0.55" stroke-width="1.4" fill="none"/>
+                                <circle cx="244" cy="82" r="2" fill="var(--accent)"/>
+                                <rect x="262" y="50" width="74" height="60" rx="8" stroke="currentColor" stroke-opacity="0.32" fill="var(--surface-elevated)"/>
+                                <rect x="272" y="61" width="54" height="29" rx="3" fill="#09090B" stroke="var(--accent)" stroke-opacity="0.45"/>
+                                <text x="299" y="74" text-anchor="middle" fill="#DDBB6A" font-family="JetBrains Mono" font-size="10" font-weight="600">A</text>
+                                <text x="299" y="85" text-anchor="middle" fill="#D3D3D5" font-family="JetBrains Mono" font-size="6.8">ESP32 OLED</text>
+                                <text x="299" y="102" text-anchor="middle" fill="currentColor" fill-opacity="0.7" font-family="JetBrains Mono" font-size="7.5">DISPLAY</text>
+                            </svg>
+                            <span class="preview-badge">Featured &middot; AI + IoT</span>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-meta"><span>Computer Vision &amp; ESP32</span><span class="meta-sep">/</span><span>2,520 Images</span></div>
+                            <h3 class="project-title">American Sign Language (ASL) Recognition</h3>
+                            <p class="project-desc">36-class visual classifier running live from camera input in 30–50 ms and streaming recognized letters over Wi-Fi to an ESP32 OLED readout.</p>
+                            <div class="project-tags"><span>Python</span><span>ESP32</span><span>Wi-Fi</span><span>OLED</span></div>
+                            <div class="project-actions">
+                                <a href="projects.html#asl" class="link-btn"><span>Inspect in Projects</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal">
+                        <div class="project-preview" aria-hidden="true">
+                            <svg class="schematic" viewBox="0 0 360 160" fill="none">
+                                <path d="M56 112 C40 80 58 44 96 42 C100 78 82 108 56 112 Z" stroke="var(--accent)" stroke-width="1.7" fill="var(--accent-soft)"/>
+                                <path d="M56 112 L86 58" stroke="var(--accent)" stroke-width="1.2" stroke-opacity="0.75"/>
+                                <text x="72" y="132" text-anchor="middle" fill="currentColor" fill-opacity="0.65" font-family="JetBrains Mono" font-size="8">LEAF INPUT</text>
+                                <g stroke="currentColor" stroke-opacity="0.22" stroke-width="1">
+                                    <line x1="126" y1="54" x2="180" y2="44"/><line x1="126" y1="54" x2="180" y2="80"/>
+                                    <line x1="126" y1="80" x2="180" y2="44"/><line x1="126" y1="80" x2="180" y2="80"/>
+                                    <line x1="126" y1="80" x2="180" y2="116"/><line x1="126" y1="106" x2="180" y2="80"/>
+                                    <line x1="180" y1="44" x2="232" y2="62"/><line x1="180" y1="80" x2="232" y2="96"/>
+                                </g>
+                                <circle cx="126" cy="54" r="5" fill="var(--surface-elevated)" stroke="var(--accent)" stroke-width="1.5"/>
+                                <circle cx="126" cy="80" r="5" fill="var(--surface-elevated)" stroke="var(--accent)" stroke-width="1.5"/>
+                                <circle cx="126" cy="106" r="5" fill="var(--surface-elevated)" stroke="var(--accent)" stroke-width="1.5"/>
+                                <circle cx="180" cy="44" r="5.5" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="1.5"/>
+                                <circle cx="180" cy="80" r="5.5" fill="var(--accent)"/>
+                                <circle cx="180" cy="116" r="5.5" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="1.5"/>
+                                <circle cx="232" cy="62" r="5" fill="var(--surface-elevated)" stroke="currentColor" stroke-opacity="0.55" stroke-width="1.5"/>
+                                <circle cx="232" cy="96" r="5" fill="var(--surface-elevated)" stroke="var(--accent)" stroke-width="1.5"/>
+                                <text x="180" y="136" text-anchor="middle" fill="currentColor" fill-opacity="0.65" font-family="JetBrains Mono" font-size="8">CNN &middot; 6,300+ IMAGES</text>
+                                <rect x="254" y="49" width="84" height="62" rx="8" stroke="var(--accent)" stroke-opacity="0.55" fill="var(--surface-elevated)"/>
+                                <text x="296" y="70" text-anchor="middle" fill="var(--accent)" font-family="JetBrains Mono" font-size="8.5" font-weight="600">21 CLASSES</text>
+                                <text x="296" y="91" text-anchor="middle" fill="currentColor" fill-opacity="0.85" font-family="JetBrains Mono" font-size="7.5">DIAGNOSIS +</text>
+                                <text x="296" y="102" text-anchor="middle" fill="currentColor" fill-opacity="0.85" font-family="JetBrains Mono" font-size="7.5">TREATMENT</text>
+                            </svg>
+                            <span class="preview-badge">Featured &middot; Hackathon</span>
+                        </div>
+                        <div class="project-body">
+                            <div class="project-meta"><span>Data Dynamos 24-Hr Hackathon</span><span class="meta-sep">/</span><span>Jan 2026</span></div>
+                            <h3 class="project-title">Plant Disease Detection (PHYTON)</h3>
+                            <p class="project-desc">Convolutional neural network trained on ~6,300 leaf images across 21 categories, pairing disease predictions with treatment suggestions.</p>
+                            <div class="project-tags"><span>Python</span><span>CNN</span><span>OpenCV</span><span>TensorFlow</span></div>
+                            <div class="project-actions">
+                                <a href="projects.html#phyton" class="link-btn"><span>Inspect in Projects</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+                                <a href="https://github.com/MOKSHITHSRITEJ/PHYTON" target="_blank" rel="noopener noreferrer" class="ext-link"><span>Source Code ↗</span></a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Engineering Principle (Hanging Punctuation) -->
+        <section class="section section-alt">
+            <div class="container">
+                <div class="quote-band reveal">
+                    <blockquote class="pull-quote">
+                        <p>Good engineering earns trust in the small details: fast response times, hardware that behaves predictably, and interfaces anyone can read without friction.</p>
+                        <footer>&mdash; Mokshith Sri Tej Posimsetty</footer>
+                    </blockquote>
+                </div>
+            </div>
+        </section>
+
+        <!-- Direct Navigation Cards -->
+        <section class="section">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="section-eyebrow">NAV-03 // EXPLORE</span>
+                    <h2 class="section-title">Navigate the portfolio</h2>
+                </div>
+                <div class="grid-3">
+                    <a href="about.html" class="focus-card reveal">
+                        <span class="card-num">01 / ABOUT</span>
+                        <h3 style="margin-top:12px;">Background &amp; Journey</h3>
+                        <p>Education credentials, technical skills, Student Council leadership, and 8+ hackathons &amp; workshops.</p>
+                        <span class="link-btn">Read About ↗</span>
                     </a>
-                    <a href="https://leetcode.com/u/Mokshith_2912/" class="social-link" title="LeetCode">
-                        <svg viewBox="0 0 24 24"><path d="M13.483 0a1.6 1.6 0 0 0-1.132.468L2.836 10.983a1.6 1.6 0 0 0 0 2.263l9.515 9.515a1.6 1.6 0 0 0 2.263 0l2.122-2.122a1.6 1.6 0 0 0 0-2.263l-7.393-7.393 7.393-7.393a1.6 1.6 0 0 0 0-2.263L14.614.468A1.6 1.6 0 0 0 13.483 0zM9.515 12l5.657 5.657-1.414 1.414L6.687 12l7.071-7.071 1.414 1.414L9.515 12z"/></svg>
+                    <a href="lab.html" class="focus-card reveal">
+                        <span class="card-num">02 / MISSION LAB</span>
+                        <h3 style="margin-top:12px;">Space, Drone &amp; AI Lab</h3>
+                        <p>Live ISS tracker, 2-axis drone PID stabilizer, ESP32/Arduino pinout map, and 3&times;3 CNN convolution visualizer.</p>
+                        <span class="link-btn">Launch Lab ↗</span>
+                    </a>
+                    <a href="contact.html" class="focus-card reveal">
+                        <span class="card-num">03 / CONTACT</span>
+                        <h3 style="margin-top:12px;">Start a Conversation</h3>
+                        <p>Validated inquiry form, clickable email &amp; phone, live IST time, and downloadable resume PDF.</p>
+                        <span class="link-btn">Get in Touch ↗</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="index.html" class="brand" aria-label="Mokshith Sri Tej — Back to home">
+                        <span class="brand-mark brand-mark-sm" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                <polyline points="8 6 2 12 8 18"></polyline>
+                                <polyline points="16 6 22 12 16 18"></polyline>
+                                <line x1="14" y1="4" x2="10" y2="20"></line>
+                            </svg>
+                        </span>
+                        <span>Mokshith Sri Tej<span class="brand-dot">.</span></span>
+                    </a>
+                    <p class="footer-about">B.Tech CSE (AI &amp; ML) undergraduate building real-time computer vision apps, ESP32/Arduino hardware, and modern web systems in Hyderabad, India.</p>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Pages</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About &amp; Journey</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="lab.html">Engineering Lab</a></li>
+                        <li><a href="analytics.html">Live Analytics</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3>Connect</h3>
+                    <ul>
+                        <li><a href="mailto:mokshithsritejposimsetty@gmail.com">Email</a></li>
+                        <li><a href="tel:+917989739576">+91 79897 39576</a></li>
+                        <li><a href="https://github.com/MOKSHITHSRITEJ" target="_blank" rel="noopener noreferrer">GitHub ↗</a></li>
+                        <li><a href="https://www.linkedin.com/in/mokshith-sri-tej-posimsetty-36904433a/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></li>
+                        <li><a href="https://leetcode.com/u/Mokshith_2912/" target="_blank" rel="noopener noreferrer">LeetCode ↗</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <span>&copy; <span id="copyright-year">2026</span> Mokshith Sri Tej Posimsetty</span>
+                <div class="footer-meta">
+                    <span class="live-clock" data-live-clock>Hyderabad (IST)</span>
+                    <a href="Mokshith_Sri_Tej_Posimsetty_Resume.pdf" download="Mokshith_Sri_Tej_Posimsetty_Resume.pdf">Resume (PDF)</a>
+                    <a href="#top" class="back-top" aria-label="Back to top">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <line x1="12" y1="19" x2="12" y2="5"></line>
+                            <polyline points="5 12 12 5 19 12"></polyline>
+                        </svg>
                     </a>
                 </div>
             </div>
         </div>
- 
-        <img src="/IMAGES/profile-pic.jpg" alt="Mokshith Sri Tej" class="profile-pic" id="my-profile-pic">
-    </header>
+    </footer>
 
-    <h2 class="section-title">What I Do</h2>
-    <div class="services-container">
-        <div class="service-card">
-            <img src="/IMAGES/python-removebg-preview.png" height="120px">
-            <h3>Python & AI Solutions</h3>
-            <p>Developing automated scripts and leveraging AI concepts to build smart software solutions. Skilled in data handling and logic building.</p>
-        </div>
-
-        <div class="service-card">
-            <img src="/IMAGES/WEB-DEV-LOGO.png" width="230px">
-            <h3>Web Development</h3>
-            <p>Crafting responsive and interactive websites using HTML, CSS, and modern frameworks to connect people and share information.</p>
-        </div>
-
-        <div class="service-card">
-            <img src="/IMAGES/IOT.png" width="120px">
-            <h3>IoT & Electronics</h3>
-            <p>Exploring the intersection of hardware and software. Building projects like mini desktop clock and weather report system using sensors,ESP32 and cameras.</p>
-        </div>
-    </div>
-    <script src="Home.js"></script>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="app.js"></script>
+    <script src="hero-lab.js"></script>
+    <script src="persona.js"></script>
+    <script src="chatbot.js"></script>
+    <script src="terminal-resume.js"></script>
 </body>
 </html>
